@@ -1,0 +1,8 @@
+參考原程式,重新編寫自動發送信件程式:
+1.以windows內建的outlook api來發送exchange信件
+2.讀取automate-email_content.csv, 欄位定義為群組名稱,變數名稱,變數內容
+3.處理同一個群組名稱的變數名稱,用來發送一封信件
+4.變數名稱包含,switch:本次是否發送的開關,schedule:每周發送的日期,sender:發信人,to:收信人,cc:副本收信人,bcc:密件收信人,subject:信件主旨,body:用來套用信件內容的樣本檔案,attachment:夾帶附件的路徑含檔案名稱,其餘未指明變數用來套用樣本檔案內的變數,前後以'%'標示
+5.收信人以及附件檔案,若有兩個以上以';'區隔
+6.執行結果紀錄在'automate-email.log'
+

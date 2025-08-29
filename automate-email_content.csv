@@ -1,0 +1,23 @@
+topic,item,value
+labStatus,switch,1
+labStatus,schedule,"friday"
+labStatus,sender,"sampord25438@hotmail.com"
+labStatus,to,"abc@xxx.com.tw"
+labStatus,cc,"sampord25438@hotmail.com"
+labStatus,bcc,""
+labStatus,subject,'mail test'
+labStatus,body,'template_labstatus.html'
+labStatus,attachment,"D:\automate-email_content.csv"
+labStatus,lab1Status,"啟動"
+labStatus,lab2Status,"關閉"
+labBuyoff,switch,1
+labBuyoff,schedule,"monday"
+labBuyoff,sender,"sampord25438@hotmail.com"
+labBuyoff,to,"abc@xxx.com.tw"
+labBuyoff,cc,"bt994846@sampo.com.tw"
+labBuyoff,bcc,"xxx@xxx.com.tw"
+labBuyoff,subject,'mail test'
+labBuyoff,body,'template_labbuyoff.html'
+labBuyoff,lab1,"本周已完成xxx。"
+labBuyoff,lab2,"無"
+labBuyoff,attachment,""
